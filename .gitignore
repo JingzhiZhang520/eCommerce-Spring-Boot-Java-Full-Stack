@@ -1,0 +1,72 @@
+# =======================================
+# GLOBAL IGNORE
+# =======================================
+.DS_Store
+*.log
+logs
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Ignore all .env files everywhere
+*.env
+
+# =======================================
+# FRONTEND (ecom-frontend)
+# =======================================
+ecom-frontend/node_modules/
+ecom-frontend/dist/
+ecom-frontend/dist-ssr/
+ecom-frontend/.vite/
+ecom-frontend/.cache/
+ecom-frontend/npm-debug.log*
+ecom-frontend/yarn-debug.log*
+ecom-frontend/yarn-error.log*
+ecom-frontend/pnpm-debug.log*
+ecom-frontend/lerna-debug.log*
+
+# VSCode (frontend)
+ecom-frontend/.vscode/*
+!ecom-frontend/.vscode/extensions.json
+
+# =======================================
+# BACKEND (sb-ecom)
+# =======================================
+sb-ecom/target/
+sb-ecom/mvnw.cmd
+sb-ecom/mvnw
+sb-ecom/.mvn/wrapper/maven-wrapper.jar
+
+sb-ecom/nbproject/private/
+sb-ecom/nbbuild/
+sb-ecom/dist/
+sb-ecom/nbdist/
+sb-ecom/.nb-gradle/
+sb-ecom/build/
+
+# allow target/build only inside src folders
+!sb-ecom/**/src/main/**/target/
+!sb-ecom/**/src/test/**/target/
+!sb-ecom/**/src/main/**/build/
+!sb-ecom/**/src/test/**/build/
+
+# Spring Tool Suite
+sb-ecom/.apt_generated
+sb-ecom/.classpath
+sb-ecom/.factorypath
+sb-ecom/.project
+sb-ecom/.settings/
+sb-ecom/.springBeans
+sb-ecom/.sts4-cache
+
+# IntelliJ
+sb-ecom/.idea/
+sb-ecom/*.iws
+sb-ecom/*.iml
+sb-ecom/*.ipr
+
+# VS Code (backend)
+sb-ecom/.vscode/
